@@ -19,6 +19,7 @@ Plugin Boutique
 	Ample Guitar
 	Magic switch (chorus)
 	2 ebooks de mixing
+[Free VST Plugins You Should Actually Get \| Plugin Boutique](https://www.pluginboutique.com/articles/2057-Free-VST-Plugins-You-Should-Actually-Get)
 
 
 
