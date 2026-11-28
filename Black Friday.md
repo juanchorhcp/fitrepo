@@ -1,4 +1,5 @@
-Pigments $79
+Por ahora compro: Pigments $79 y Cristallizer $5
+			Ver el de UJAM de $1 + gift a eleci
 
 Hay 3 bundles en Plugin boutique
 
