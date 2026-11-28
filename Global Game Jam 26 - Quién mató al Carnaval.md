@@ -109,6 +109,11 @@ Perc
 
 --- 
 
+### Acordes
+F-Am
+Em-C-Em-Am
+
+G7
 ## Sound design:
 
 Main character: 
