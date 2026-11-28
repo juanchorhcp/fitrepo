@@ -113,7 +113,8 @@ Perc
 F-Am
 Em-C-Em-Am
 
-G7
+G7 - C - E7 - Am
+(02123) (00030) (12020) (20000)
 ## Sound design:
 
 Main character: 
