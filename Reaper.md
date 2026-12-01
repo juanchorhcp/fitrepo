@@ -72,6 +72,10 @@ Moog en Analog Lab
 #### Synths
 Flow Motion FM synth (free - waves)
 
+#### Piano
+UJAM Vogue
+
+
 #### Drums
 Synsonic bd-909: synth drum
 Addictive drums 2 (download)
