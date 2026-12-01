@@ -52,6 +52,9 @@ TDR Nova
 Green dynamic eq (Tukan)
 
 ### Saturation
+
+Rogue pre focus by Waves - 6 modulos 
+
 ### Reverb
 Smartelectronix ambience: Classic flexible pleasant reverb
 QR-250 (CRLFF-0V5EN-A08V2-NWSM3-GTYBG)
