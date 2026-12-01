@@ -79,6 +79,7 @@ UJAM Vogue
 #### Drums
 Synsonic bd-909: synth drum
 Addictive drums 2 (download)
+TRIAZ player (Free)
 
 #### Orquesta
 The free orchestra 2
