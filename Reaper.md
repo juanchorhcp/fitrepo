@@ -10,8 +10,8 @@ Afinador
 
 Mas en reapertips
 
-### Plugins por categoría
-#### Free bundles
+## Plugins por categoría
+### Free bundles
 Kiloheartz (sound design effects)
 MFreeFXBundle (mixing y tools)
 Plugin Boutique 
@@ -23,7 +23,7 @@ Plugin Boutique
 
 
 
-#### Maybe-buy
+### Maybe-buy
 Gulfoss 
 DreamMachine $9
 Cristallizer $5 + plugin gratis
@@ -31,67 +31,67 @@ Total VI max 2 $49: modo bass 2, modo piano, modo drums 2 y más
 Pigments $79
 
 
-#### Tools
+### Tools
 Izotope RX elements
 Izotope Insight: datos de loudness, spectrum, etc.
 TDR Prism: spectrum analyser focused on human hearing
 BlueCat Freq Analyst
 
-#### Master
+### Master
 TDR VOS SLICKEQ
 
-#### Lo-fi
+### Lo-fi
 JS Nostalgizer
 Chow tape model (free)
 
-#### EQ/Dynamic EQ
+### EQ/Dynamic EQ
 	Reducir freq que solo molestan a veces. 
 	Tighten up low end de la mezcla
 	Arreglar Frequency masking entre instrumentos
 TDR Nova
 Green dynamic eq (Tukan)
 
-###
-#### Reverb
+### Saturation
+### Reverb
 Smartelectronix ambience: Classic flexible pleasant reverb
 QR-250 (CRLFF-0V5EN-A08V2-NWSM3-GTYBG)
 MAGIC7 (free)
 
-#### Delays
+### Delays
 Deelay
 Valhalla supermassive
 Echodude (parecido al valhalla)
 
 
-#### Multifuncionales
+### Multifuncionales
 StudioVerse audio effects (free demo waves)
 StudioVerse Instruments (free demo waves)
 
-#### Bass synths
+### Bass synths
 TAL Bassline
 Moog en Analog Lab
 
-#### Synths
+### Synths
 Flow Motion FM synth (free - waves)
 
-#### Piano
+### Piano
 UJAM Vogue
 
 
-#### Drums
+### Drums
 Synsonic bd-909: synth drum
 Addictive drums 2 (download)
 TRIAZ player (Free)
 
-#### Orquesta
+### Orquesta
 The free orchestra 2
 BBC
 Splice (Labs)
 
-#### Sound engines
+### Sound engines
 Texture loom by S1gns of life: atmospheric sounds
 
-#### Marcas
+### Marcas
 Izotope: RX elements, Vinyl, Ozone imager, Vocal doubler, Insight, Neutron 4 elements
 
 Averiguar:
