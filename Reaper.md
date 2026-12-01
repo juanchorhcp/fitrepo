@@ -28,6 +28,9 @@ Gulfoss
 DreamMachine $9
 Cristallizer $5 + plugin gratis
 Pigments $79
+UJAM
+	kandy
+	
 
 
 ### Tools
