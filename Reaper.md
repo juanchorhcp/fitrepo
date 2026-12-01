@@ -27,7 +27,6 @@ Plugin Boutique
 Gulfoss 
 DreamMachine $9
 Cristallizer $5 + plugin gratis
-Total VI max 2 $49: modo bass 2, modo piano, modo drums 2 y más
 Pigments $79
 
 
@@ -53,7 +52,8 @@ Green dynamic eq (Tukan)
 
 ### Saturation
 
-Rogue pre focus by Waves - 6 modulos 
+Rogue pre focus by Waves
+	6 módulos: tape, heat, body, bite, silk, iron
 
 ### Reverb
 Smartelectronix ambience: Classic flexible pleasant reverb
