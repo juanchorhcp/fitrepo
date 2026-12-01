@@ -31,7 +31,6 @@ Pigments $79
 UJAM
 	kandy
 	cozy
-	glory: mm es trap
 
 
 ### Tools
