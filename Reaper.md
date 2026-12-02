@@ -62,6 +62,7 @@ Rogue pre focus by Waves
 Smartelectronix ambience: Classic flexible pleasant reverb
 QR-250 (CRLFF-0V5EN-A08V2-NWSM3-GTYBG)
 MAGIC7 (free)
+Cristalline by Baby Audio
 
 ### Delays
 Deelay
