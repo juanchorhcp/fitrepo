@@ -94,6 +94,8 @@ The free orchestra 2
 BBC
 Splice (Labs)
 
+### Effects
+UJAM Finisher Micro
 ### Sound engines
 Texture loom by S1gns of life: atmospheric sounds
 
