@@ -96,6 +96,7 @@ Splice (Labs)
 
 ### Effects
 UJAM Finisher Micro
+UJAM Voodoo (gtr)
 ### Sound engines
 Texture loom by S1gns of life: atmospheric sounds
 
