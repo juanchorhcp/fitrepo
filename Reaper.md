@@ -95,8 +95,10 @@ BBC
 Splice (Labs)
 
 ### Effects
-UJAM Finisher Micro
+UJAM Finisher Micro (drums - master creativo)
 UJAM Voodoo (gtr)
+QUASAR-106 (sound design creativo - filtro - chorus)
+
 ### Sound engines
 Texture loom by S1gns of life: atmospheric sounds
 
