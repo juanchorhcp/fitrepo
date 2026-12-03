@@ -1,14 +1,14 @@
-Cosas para customizarle:
-[Level up your transport bar with Gridbox and Chordbox for REAPER](https://reapertips.com/post/level-up-your-transport-bar-with-gridbox-and-chordbox-for-reaper) (chordbox)
+## Customiz:
 
 
-### Scripts
+
+## Scripts
 
 Reaticulate: para automatizar feeling de instrumentos orquestales
 
-Afinador
+## Tricks
+[REAPER automation modes explained](https://reapertips.com/post/reaper-automation-modes-explained)
 
-Mas en reapertips
 
 ## Plugins por categoría
 ### Free bundles
