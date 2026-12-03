@@ -1,6 +1,4 @@
-## Customiz:
-
-
+## Customization:
 
 ## Scripts
 
