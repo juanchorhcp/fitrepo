@@ -23,7 +23,7 @@ Plugin Boutique
 
 ### Maybe-buy
 Gulfoss 
-DreamMachine $9
+Triaz (tengo triaz player)
 
 
 ### Tools
@@ -65,7 +65,7 @@ Echodude (parecido al valhalla)
 
 ### Vocal processing
 MIO by 13x audio (free)
-T-De esser
+T-De-Esser 2 (free)
 ### Multifuncionales
 StudioVerse audio effects (free demo waves)
 StudioVerse Instruments (free demo waves)
