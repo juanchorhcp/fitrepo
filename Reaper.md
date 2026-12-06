@@ -1,4 +1,4 @@
-## Customization:
+## Customization
 
 ## Scripts
 
@@ -24,11 +24,6 @@ Plugin Boutique
 ### Maybe-buy
 Gulfoss 
 DreamMachine $9
-Cristallizer $5 + plugin gratis
-Pigments $79
-UJAM
-	kandy
-	cozy
 
 
 ### Tools
@@ -68,6 +63,8 @@ Valhalla supermassive
 Echodude (parecido al valhalla)
 
 
+### Vocal processing
+MIO by 13x au
 ### Multifuncionales
 StudioVerse audio effects (free demo waves)
 StudioVerse Instruments (free demo waves)
