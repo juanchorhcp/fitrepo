@@ -56,6 +56,7 @@ Smartelectronix ambience: Classic flexible pleasant reverb
 QR-250 (CRLFF-0V5EN-A08V2-NWSM3-GTYBG)
 MAGIC7 (free)
 Cristalline by Baby Audio
+LOFT by 13x audio (free)
 
 ### Delays
 Deelay
