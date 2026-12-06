@@ -47,7 +47,7 @@ TDR Nova
 Green dynamic eq (Tukan)
 
 ### Saturation
-
+Saturation knob
 Rogue pre focus by Waves
 	6 módulos: tape, heat, body, bite, silk, iron
 
@@ -64,7 +64,8 @@ Echodude (parecido al valhalla)
 
 
 ### Vocal processing
-MIO by 13x au
+MIO by 13x audio (free)
+T-De esser
 ### Multifuncionales
 StudioVerse audio effects (free demo waves)
 StudioVerse Instruments (free demo waves)
