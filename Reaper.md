@@ -34,6 +34,7 @@ BlueCat Freq Analyst
 
 ### Master
 TDR VOS SLICKEQ
+bx_masterdesk
 
 ### Lo-fi
 JS Nostalgizer
@@ -96,7 +97,7 @@ Splice (Labs)
 UJAM Finisher Micro (drums - master creativo)
 UJAM Voodoo (gtr)
 QUASAR-106 (sound design creativo - filtro - chorus)
-bx_boom ()
+bx_boom (bass enhancer)
 
 ### Sound engines
 Texture loom by S1gns of life: atmospheric sounds
