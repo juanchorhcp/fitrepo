@@ -102,7 +102,8 @@ Texture loom by S1gns of life: atmospheric sounds
 
 ### Marcas
 Izotope: RX elements, Vinyl, Ozone imager, Vocal doubler, Insight, Neutron 4 elements
-
+Slate digital 16 plugins de mezcla
+	Destacados: Fresh air
 Averiguar:
 Also, the Keepforest free instruments are delightful: if you're doing/looking to get into hybrid orchestral, I can recommend them without reservation.
 Bertom vocal compressor
