@@ -1,6 +1,7 @@
 True believer chorus: I'm the oneeeeee
 Negative self talk
 Showbiz: In the foooog (con vocoder) - el ultimo estribillo
+Love me different: Eliza tells me I'll be fine + un cachito del chorus
 
 Parte 2:
 Whim: I want to be in looooove
