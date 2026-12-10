@@ -8,5 +8,5 @@ Videos:
 
 [Playtime 2 - The Clip Engine - YouTube](https://www.youtube.com/watch?v=6iEMKUcwzMs&list=PL0bFMT0iEtAhC_8qvjgm4Va9KzKOrLwL2)
 
-### 
-
+### Controlador con botones para live
+[AKAI APC Key 25 - Mercado Libre](https://www.mercadolibre.com.ar/controlador-midi-pad-teclado-akai-apc-key-25-mk2-25-teclas-retroiluminado/p/MLA26035140?pdp_filters=item_id%3AMLA1562506539#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=e2e06b76-b2e3-4d54-a8fd-9b0013c67c37&overlay_label_capability=not_apply&wid=MLA1562506539&sid=search)
