@@ -16,3 +16,10 @@ Library > Show splice
 Library > Show Push ?
 
 # Playlists
+
+Ableton:
+[Learn Live: Setting your Preferences - YouTube](https://www.youtube.com/watch?v=TwQC9EU2BYE&list=PLoh4MB-kbBmJzrC6sxdnmu9YoomWmBmJh)
+[Learn Live 12: Live’s user interface - YouTube](https://www.youtube.com/watch?v=_XDkA_f8n08&list=PLoh4MB-kbBmJ7dR67GF1vQXbPdZyg4YQz)
+[Learn Push 2: Unboxing - YouTube](https://www.youtube.com/watch?v=Lu4Y8hObjCs&list=PLoh4MB-kbBmKXRhohbHS7Qjv3vazRl4X_)
+
+
