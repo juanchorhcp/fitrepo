@@ -11,4 +11,8 @@ https://www.ableton.com/en/blog/minus/
 	* [Dummy: Inside The Machine, Outside The Box](https://www.ableton.com/en/blog/dummy-inside-the-machine-outside-the-box/)
 	* "Push" tag articles [Posts tagged with Push \| Ableton](https://www.ableton.com/en/blog/tags/ableton-product/push/)
 * [Free Ableton Live Packs – PerforModule](https://performodule.com/free/)
-* 
+# Config
+Library > Show splice
+Library > Show Push ?
+
+# Playlists
