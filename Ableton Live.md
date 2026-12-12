@@ -5,4 +5,7 @@ https://www.ableton.com/en/blog/minus/
 * [Free Ableton Live Looping Template – ARIatHome Style (SAGE 808)](https://allprojectfiles.com/project/free-ableton-live-looping-template-ariathome-style-sage-808/?utm_source=chatgpt.com)
 * [Free Ableton Live Performance Template – Guitar & Looper (Cloudchord)](https://allprojectfiles.com/project/free-ableton-live-performance-template-guitar-looper-cloudchord/?utm_source=chatgpt.com)
 * Más de la misma página web: [Free Ableton Live Templates Project Files – All Project Files](https://allprojectfiles.com/ableton-live/template/?utm_source=chatgpt.com)
-* Página de ableton download
+* Página de ableton downloads: [Downloads \| Ableton](https://www.ableton.com/en/blog/categories/downloads/?utm_source=chatgpt.com)
+	* [Patrick Belaga: Zelda, Minimalism and the Cello](https://www.ableton.com/en/blog/patrick-belaga-zelda-minimalism-cello/)
+	* [Lusine: Melting Into The Moment](https://www.ableton.com/en/blog/lusine-melting-into-the-moment/)
+	* [Dummy: Inside The Machine, Outside The Box](https://www.ableton.com/en/blog/dummy-inside-the-machine-outside-the-box/)
