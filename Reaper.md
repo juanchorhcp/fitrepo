@@ -5,6 +5,7 @@
 Reaticulate: para automatizar feeling de instrumentos orquestales
 
 ## Tricks
+#### Automation
 [REAPER automation modes explained](https://reapertips.com/post/reaper-automation-modes-explained)
 #### Lower CPU usage
 ##### raise sample rate
