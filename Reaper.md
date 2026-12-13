@@ -9,7 +9,11 @@ Reaticulate: para automatizar feeling de instrumentos orquestales
 #### Lower CPU usage
 ##### Apply FX to items
 ##### Freeze/unfreeze tracks
-##### 
+##### Force bypass when silenced (vst-fx)
+
+In the FX browser, **right click** the plugin and select Default settings for new instances > Auto-bypass plugin on silence
+
+![](https://media.reapertips.com/posts/2022/12/639dc6d111378a5c06a1b1c3_e05d11c4-1f2a-4e71-a7a6-bb5bfc79a5e7-391ed2bd.webp)
 
 You can right click any item and select "Apply track/take FX to items as new take".
 
@@ -20,6 +24,7 @@ This is perfect for when you are having a small section with tons of plugins and
 This isn't destructive either, you will still have the original as a take!
 
 
+##### 
 ## Plugins por categoría
 ### Free bundles
 Kiloheartz (sound design effects)
