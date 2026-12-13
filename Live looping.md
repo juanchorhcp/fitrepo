@@ -1,5 +1,7 @@
 ### Arturia Minilab
-Tuto rápido p
+[Tuto rápido para conectar a Ableton (y pedal) How to use Arturia Minilab MKII as a looper - YouTube](https://www.youtube.com/shorts/0PTt6LxeUZM)
+
+
 
 ### Playtime
 Playtime es un plugin para [[Reaper]] que lo hace verse y manejarse como Ableton Live
