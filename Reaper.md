@@ -6,6 +6,16 @@ Reaticulate: para automatizar feeling de instrumentos orquestales
 
 ## Tricks
 [REAPER automation modes explained](https://reapertips.com/post/reaper-automation-modes-explained)
+#### Lower CPU usage
+##### Apply FX to items
+
+You can right click any item and select "Apply track/take FX to items as new take".
+
+![](https://media.reapertips.com/posts/2022/12/639dc6d111378af095a1b1ca_1d54adb1-7cd1-42db-835e-f83b288f9623-53b32237.webp)
+
+This is perfect for when you are having a small section with tons of plugins and you just wanna render that part.
+
+This isn't destructive either, you will still have the original as a take!
 
 
 ## Plugins por categoría
