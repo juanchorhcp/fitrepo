@@ -16,7 +16,7 @@ This is perfect for when you are having a small section with tons of plugins and
 
 This isn't destructive either, you will still have the original as a take!
 ##### Freeze/unfreeze tracks
-Con los boton
+Con los botones que armé se puede revertir el freezing en cualquier momento
 ##### Force bypass when silenced (vst-fx)
 
 In the FX browser, **right click** the plugin and select Default settings for new instances > Auto-bypass plugin on silence
@@ -26,7 +26,8 @@ In the FX browser, **right click** the plugin and select Default settings for ne
 
 
 
-##### 
+##### Subprojects
+Útil para sound design
 ## Plugins por categoría
 ### Free bundles
 Kiloheartz (sound design effects)
