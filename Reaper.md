@@ -28,6 +28,7 @@ In the FX browser, **right click** the plugin and select Default settings for ne
 
 ##### Subprojects
 Útil para sound design
+Útil cuando estoy en una sección sola de la canción
 ## Plugins por categoría
 ### Free bundles
 Kiloheartz (sound design effects)
