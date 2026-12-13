@@ -8,6 +8,8 @@ Reaticulate: para automatizar feeling de instrumentos orquestales
 [REAPER automation modes explained](https://reapertips.com/post/reaper-automation-modes-explained)
 #### Lower CPU usage
 ##### Apply FX to items
+##### Freeze/unfreeze tracks
+##### 
 
 You can right click any item and select "Apply track/take FX to items as new take".
 
