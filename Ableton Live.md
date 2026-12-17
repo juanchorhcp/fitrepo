@@ -1,4 +1,4 @@
-[Download Ableton Live 12 Suite v12.4.17 WiN-Audiowarez » AudioZ](https://audioz.download/software/305850-download_ableton-live-12-suite-v12417-win-audiowarez.html)
+❗ [Download Ableton Live 12 Suite v12.4.17 WiN-Audiowarez » AudioZ](https://audioz.download/software/305850-download_ableton-live-12-suite-v12417-win-audiowarez.html)
 
 # Templates
 * Un random q compartio en reddit
@@ -26,3 +26,7 @@ Ableton:
 [Learn Push 2: Unboxing - YouTube](https://www.youtube.com/watch?v=Lu4Y8hObjCs&list=PLoh4MB-kbBmKXRhohbHS7Qjv3vazRl4X_)
 
 
+
+# Samples
+[Free Sample Packs \| Royalty-Free Loops, Drums & MIDI – Prosound Sonics](https://www.prosoundsonics.com/collections/free-sample-packs) 5 free packs
+[Download Free Loops, Samples, Acapellas & Software \| Looperman](https://www.looperman.com/) Acá es todo 
