@@ -1,3 +1,5 @@
+[Download Ableton Live 12 Suite v12.4.17 WiN-Audiowarez » AudioZ](https://audioz.download/software/305850-download_ableton-live-12-suite-v12417-win-audiowarez.html)
+
 # Templates
 * Un random q compartio en reddit
 https://www.ableton.com/en/blog/minus/
@@ -14,6 +16,7 @@ https://www.ableton.com/en/blog/minus/
 # Config
 Library > Show splice
 Library > Show Push ?
+Joystick --> [Control Ableton with a Game Controller! - YouTube](https://www.youtube.com/watch?v=9T_DsYbAZjQ&t=199s)
 
 # Playlists
 
