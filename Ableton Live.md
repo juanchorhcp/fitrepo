@@ -29,4 +29,4 @@ Ableton:
 
 # Samples
 [Free Sample Packs \| Royalty-Free Loops, Drums & MIDI – Prosound Sonics](https://www.prosoundsonics.com/collections/free-sample-packs) 5 free packs
-[Download Free Loops, Samples, Acapellas & Software \| Looperman](https://www.looperman.com/) Acá es todo 
+[Download Free Loops, Samples, Acapellas & Software \| Looperman](https://www.looperman.com/) Acá es todo free hecho por la comunidad
