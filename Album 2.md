@@ -5,6 +5,6 @@ Componer en estos tres meses en otra ciudad, otro trabajo, sensaciones nuevas, t
 ![[Screenshot_20261218_003441_YouTube Music.jpg]]
 
 Basar la portada en alguna foto
-
+- Noche de luna
 # Nombres
 Shining in blue
