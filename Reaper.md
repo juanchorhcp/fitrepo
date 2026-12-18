@@ -136,3 +136,13 @@ Also, the Keepforest free instruments are delightful: if you're doing/looking to
 Bertom vocal compressor
 Soundbox - all the freebies
 https://www.pluginboutique.com/products/18100?a_aid=605d605c4aba7 aca estan todos los freebies que anoté 
+### Ableton Push
+#### Script
+Does a piece of hardware really matter in this case? REAPER comes with a stock JS plugin `MIDI Snap To Key`.
+
+This statement
+
+> Now you can just rip around on the scale without fear of hitting a bad note
+
+applies to using this plugin as well
+#### Drivenbymoss 
