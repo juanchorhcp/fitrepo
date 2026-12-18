@@ -146,3 +146,4 @@ This statement
 
 applies to using this plugin as well
 #### Drivenbymoss 
+[Installation guide](https://www.youtube.com/watch?v=8_xvQ1qV-ZM)
