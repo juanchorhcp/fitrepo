@@ -24,6 +24,8 @@ Ableton:
 [Learn Live: Setting your Preferences - YouTube](https://www.youtube.com/watch?v=TwQC9EU2BYE&list=PLoh4MB-kbBmJzrC6sxdnmu9YoomWmBmJh)
 [Learn Live 12: Live’s user interface - YouTube](https://www.youtube.com/watch?v=_XDkA_f8n08&list=PLoh4MB-kbBmJ7dR67GF1vQXbPdZyg4YQz)
 [Learn Push 2: Unboxing - YouTube](https://www.youtube.com/watch?v=Lu4Y8hObjCs&list=PLoh4MB-kbBmKXRhohbHS7Qjv3vazRl4X_)
+https://youtube.com/playlist?list=PLoO2tOP2r-XsXH0lybWl9zMvYp3lpLF46&si=PhaPlJSApW1DHqC3 TAETRO ableton for begginers
+https://youtube.com/playlist?list=PLk49l5T8kn7jVM9OAMJtpIIsGZmjDU3r9&si=XYZf2dnHiDPuuWCa
 
 
 
