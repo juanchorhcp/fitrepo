@@ -2,6 +2,7 @@
 
 # Best stock plugins
 Ac piano upright
+Bonzo kit (e drums)
 
 
 # Templates
