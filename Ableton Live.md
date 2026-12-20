@@ -6,6 +6,10 @@ Ac piano upright
 Bonzo kit (e drums)
 
 ### 3rd party plugins
+Analog lab
+Pigments
+Ujam beatmaker
+XO
 
 
 
