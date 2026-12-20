@@ -1,5 +1,9 @@
 ❗ [Download Ableton Live 12 Suite v12.4.17 WiN-Audiowarez » AudioZ](https://audioz.download/software/305850-download_ableton-live-12-suite-v12417-win-audiowarez.html)
 
+# Best stock plugins
+Ac piano upright
+
+
 # Templates
 * Un random q compartio en reddit
 https://www.ableton.com/en/blog/minus/
@@ -26,7 +30,8 @@ Ableton:
 [Learn Push 2: Unboxing - YouTube](https://www.youtube.com/watch?v=Lu4Y8hObjCs&list=PLoh4MB-kbBmKXRhohbHS7Qjv3vazRl4X_)
 https://youtube.com/playlist?list=PLoO2tOP2r-XsXH0lybWl9zMvYp3lpLF46&si=PhaPlJSApW1DHqC3 TAETRO ableton for begginers
 https://youtube.com/playlist?list=PLk49l5T8kn7jVM9OAMJtpIIsGZmjDU3r9&si=XYZf2dnHiDPuuWCa artists tips ableton
-https://youtube.com/playlist?list=PLk49l5T8kn7gdEUDDmrX3Zsz6GVdyM8_x&si=vxONa5OesIA7zzsA push patterns
+https://youtube.com/playlist?list=PLk49l5T8kn7gdEUDDmrX3Zsz6GVdyM8_x&si=vxONa5OesIA7zzsA push patterns tricks and tips
+https://youtube.com/playlist?list=PLUX7iDjYre26bqH_A1h47X5ioHBXSwKCj&si=IDN7ed_CLgdCxYQP lista personal de videos de ableton
 
 
 
