@@ -1,8 +1,12 @@
 ❗ [Download Ableton Live 12 Suite v12.4.17 WiN-Audiowarez » AudioZ](https://audioz.download/software/305850-download_ableton-live-12-suite-v12417-win-audiowarez.html)
 
-# Best stock plugins
+# Best plugins
+### Stock plugins
 Ac piano upright
 Bonzo kit (e drums)
+
+### 3rd party plugins
+
 
 
 # Templates
