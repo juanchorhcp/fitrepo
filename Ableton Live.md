@@ -10,7 +10,7 @@ Analog lab
 Pigments
 Ujam beatmaker
 XO
-
+Modo bass - Ample bass litr
 
 
 # Templates
