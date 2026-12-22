@@ -88,6 +88,9 @@ Deelay
 Valhalla supermassive
 Echodude (parecido al valhalla)
 
+### Compressor
+
+Universal Audio Teletronix LA-2A Tube Compressor (UAD Connect app)
 
 ### Vocal processing
 MIO by 13x audio (free)
@@ -124,6 +127,7 @@ UJAM Finisher Micro (drums - master creativo)
 UJAM Voodoo (gtr)
 QUASAR-106 (sound design creativo - filtro - chorus)
 bx_boom (bass enhancer)
+
 
 ### Sound engines
 Texture loom by S1gns of life: atmospheric sounds
