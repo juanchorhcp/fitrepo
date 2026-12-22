@@ -110,7 +110,6 @@ Analog Lab - Pigments
 ### Piano
 UJAM Vogue
 
-
 ### Drums
 Synsonic bd-909: synth drum
 Addictive drums 2 (download)
@@ -127,7 +126,7 @@ UJAM Finisher Micro (drums - master creativo)
 UJAM Voodoo (gtr)
 QUASAR-106 (sound design creativo - filtro - chorus)
 bx_boom (bass enhancer)
-
+Universal Audio Century Tube Channel Strip (UAD Connect app)
 
 ### Sound engines
 Texture loom by S1gns of life: atmospheric sounds
