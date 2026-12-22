@@ -11,7 +11,8 @@ Pigments
 Ujam beatmaker
 XO
 Modo bass - Ample bass lite
-[Sitala - Drum Sampler Plugin](https://decomposer.de/sitala/) Sampler muy practico. Le cargas un audio y te lo separa por transientes directo a sus pads
+[Sitala - Drum Sampler Plugin](https://decomposer.de/sitala/) Sampler muy practico. Le cargas un audio y te lo separa por transientes directo a sus pads.
+	[Sitala in REAPER (plus Multiple Outputs) - YouTube](https://www.youtube.com/watch?v=BKXhJNciMLY)
 
 
 
