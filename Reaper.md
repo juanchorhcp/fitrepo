@@ -10,6 +10,7 @@ Reaticulate: para automatizar feeling de instrumentos orquestales
 #### Lower CPU usage
 ##### raise sample rate
 Subir a 1024 o 2048 -> Mixing 💕
+Bajar sample rate ----> Reducir lag al filmar/stremear 🎦
 ##### Apply FX to items
 You can right click any item and select "Apply track/take FX to items as new take".
 
