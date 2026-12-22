@@ -79,7 +79,6 @@ Chow tape model (free)
 TDR Nova
 Green dynamic eq (Tukan)
 
-
 ### Marcas
 Izotope: RX elements, Vinyl, Ozone imager, Vocal doubler, Insight, Neutron 4 elements
 Slate digital 16 plugins de mezcla
