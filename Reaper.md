@@ -33,6 +33,10 @@ In the FX browser, **right click** the plugin and select Default settings for ne
 Útil para sound design
 Útil cuando estoy en una sección sola de la canción
 ## Plugins por categoría
+
+### Maybe-buy
+Gulfoss 
+Triaz (tengo triaz player)
 ### Free bundles
 Kiloheartz (sound design effects)
 MFreeFXBundle (mixing y tools)
@@ -45,16 +49,9 @@ Plugin Boutique
 
 
 
-### Maybe-buy
-Gulfoss 
-Triaz (tengo triaz player)
 
 
-### Tools
-Izotope RX elements
-Izotope Insight: datos de loudness, spectrum, etc.
-TDR Prism: spectrum analyser focused on human hearing
-BlueCat Freq Analyst
+
 
 ### Master
 TDR VOS SLICKEQ
@@ -94,6 +91,16 @@ Echodude (parecido al valhalla)
 Universal Audio Teletronix LA-2A Tube Compressor (UAD Connect app)
 UA 1176 Classic FET Compressor (UAD Connect app)
 
+### Multifuncionales
+StudioVerse audio effects (free demo waves)
+StudioVerse Instruments (free demo waves)
+
+### Tools
+Izotope RX elements
+Izotope Insight: datos de loudness, spectrum, etc.
+TDR Prism: spectrum analyser focused on human hearing
+BlueCat Freq Analyst
+
 ### Vocal processing
 MIO by 13x audio (free)
 T-De-Esser 2 (free)
@@ -101,9 +108,6 @@ Universal Audio Topline Vocal Tune (UAD Connect app)
 Universal Audio Century Tube Channel Strip (UAD Connect app)
 UA 610 Tube Preamp & EQ Collection (UAD Connect app)
 
-### Multifuncionales
-StudioVerse audio effects (free demo waves)
-StudioVerse Instruments (free demo waves)
 
 ### Bass synths
 TAL Bassline
