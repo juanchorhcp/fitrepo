@@ -91,13 +91,14 @@ Echodude (parecido al valhalla)
 ### Compressor
 
 Universal Audio Teletronix LA-2A Tube Compressor (UAD Connect app)
-UA 1176 Classic FET Compressor (UAD)
+UA 1176 Classic FET Compressor (UAD Connect app)
 
 ### Vocal processing
 MIO by 13x audio (free)
 T-De-Esser 2 (free)
 Universal Audio Topline Vocal Tune (UAD Connect app)
 Universal Audio Century Tube Channel Strip (UAD Connect app)
+UA 610 Tube Preamp & EQ Collection (UAD Connect app)
 
 ### Multifuncionales
 StudioVerse audio effects (free demo waves)
