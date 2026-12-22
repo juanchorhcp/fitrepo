@@ -53,10 +53,13 @@ Plugin Boutique
 
 
 
-### Master
-TDR VOS SLICKEQ
-bx_masterdesk
 
+### Effects
+UJAM Finisher Micro (drums - master creativo)
+UJAM Voodoo (gtr)
+QUASAR-106 (sound design creativo - filtro - chorus)
+bx_boom (bass enhancer)
+Universal Audio Century Tube Channel Strip (UAD Connect app)
 ### Lo-fi
 JS Nostalgizer
 Chow tape model (free)
@@ -67,11 +70,9 @@ Chow tape model (free)
 	Arreglar Frequency masking entre instrumentos
 TDR Nova
 Green dynamic eq (Tukan)
-
-### Saturation
-Saturation knob
-Rogue pre focus by Waves
-	6 módulos: tape, heat, body, bite, silk, iron
+### Master
+TDR VOS SLICKEQ
+bx_masterdesk
 
 ### Reverb
 Smartelectronix ambience: Classic flexible pleasant reverb
@@ -80,6 +81,12 @@ MAGIC7 (free)
 Cristalline by Baby Audio
 LOFT by 13x audio (free)
 Universal Audio Pure Plate Reverb (UAD Connect app)
+### Saturation
+Saturation knob
+Rogue pre focus by Waves
+	6 módulos: tape, heat, body, bite, silk, iron
+
+
 
 ### Delays
 Deelay
@@ -108,37 +115,32 @@ Universal Audio Topline Vocal Tune (UAD Connect app)
 Universal Audio Century Tube Channel Strip (UAD Connect app)
 UA 610 Tube Preamp & EQ Collection (UAD Connect app)
 
-
-### Bass synths
+### VST Instruments
+#### Bass synths
 TAL Bassline
 Moog en Analog Lab
 
-### Synths
+#### Synths
 Flow Motion FM synth (free - waves)
 Analog Lab - Pigments
-### Piano
+#### Piano
 UJAM Vogue
 Keyzone
 
-### Drums
+#### Drums
 Synsonic bd-909: synth drum
 Addictive drums 2 (download)
 TRIAZ player (Free)
 [Sitala - Drum Sampler Plugin](https://decomposer.de/sitala/) Sampler muy practico. Le cargas un audio y te lo separa por transientes directo a sus pads
 
-### Orquesta
+#### Orquesta
 The free orchestra 2
 BBC
 Splice (Labs)
 
-### Effects
-UJAM Finisher Micro (drums - master creativo)
-UJAM Voodoo (gtr)
-QUASAR-106 (sound design creativo - filtro - chorus)
-bx_boom (bass enhancer)
-Universal Audio Century Tube Channel Strip (UAD Connect app)
 
-### Sound engines
+
+#### Sound engines
 Texture loom by S1gns of life: atmospheric sounds
 
 ### Marcas
