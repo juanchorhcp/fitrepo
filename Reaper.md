@@ -79,6 +79,18 @@ Chow tape model (free)
 TDR Nova
 Green dynamic eq (Tukan)
 
+
+### Marcas
+Izotope: RX elements, Vinyl, Ozone imager, Vocal doubler, Insight, Neutron 4 elements
+Slate digital 16 plugins de mezcla
+	Destacados: Fresh air
+	En general son todos para mixing: sat, comp, eq, todo onda analogico
+Averiguar:
+Also, the Keepforest free instruments are delightful: if you're doing/looking to get into hybrid orchestral, I can recommend them without reservation.
+Bertom vocal compressor
+Soundbox - all the freebies
+https://www.pluginboutique.com/products/18100?a_aid=605d605c4aba7 aca estan todos los freebies que anoté 
+
 ### Master
 TDR VOS SLICKEQ
 bx_masterdesk
@@ -100,14 +112,6 @@ Saturation knob
 Rogue pre focus by Waves
 	6 módulos: tape, heat, body, bite, silk, iron
 
-
-
-
-
-
-
-
-
 ### Tools
 Izotope RX elements
 Izotope Insight: datos de loudness, spectrum, etc.
@@ -125,40 +129,25 @@ UA 610 Tube Preamp & EQ Collection (UAD Connect app)
 #### Bass synths
 TAL Bassline
 Moog en Analog Lab
-
 #### Synths
 Flow Motion FM synth (free - waves)
 Analog Lab - Pigments
 #### Piano
 UJAM Vogue
 Keyzone
-
 #### Drums
 Synsonic bd-909: synth drum
 Addictive drums 2 (download)
 TRIAZ player (Free)
 [Sitala - Drum Sampler Plugin](https://decomposer.de/sitala/) Sampler muy practico. Le cargas un audio y te lo separa por transientes directo a sus pads
-
 #### Orquesta
 The free orchestra 2
 BBC
 Splice (Labs)
-
-
-
 #### Sound engines
 Texture loom by S1gns of life: atmospheric sounds
 
-### Marcas
-Izotope: RX elements, Vinyl, Ozone imager, Vocal doubler, Insight, Neutron 4 elements
-Slate digital 16 plugins de mezcla
-	Destacados: Fresh air
-	En general son todos para mixing: sat, comp, eq, todo onda analogico
-Averiguar:
-Also, the Keepforest free instruments are delightful: if you're doing/looking to get into hybrid orchestral, I can recommend them without reservation.
-Bertom vocal compressor
-Soundbox - all the freebies
-https://www.pluginboutique.com/products/18100?a_aid=605d605c4aba7 aca estan todos los freebies que anoté 
+
 ## Ableton Push
 #### Script
 Does a piece of hardware really matter in this case? REAPER comes with a stock JS plugin `MIDI Snap To Key`.
