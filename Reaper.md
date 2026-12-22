@@ -82,6 +82,7 @@ QR-250 (CRLFF-0V5EN-A08V2-NWSM3-GTYBG)
 MAGIC7 (free)
 Cristalline by Baby Audio
 LOFT by 13x audio (free)
+Universal Audio Pure Plate Reverb (UAD Connect app)
 
 ### Delays
 Deelay
@@ -146,7 +147,7 @@ Also, the Keepforest free instruments are delightful: if you're doing/looking to
 Bertom vocal compressor
 Soundbox - all the freebies
 https://www.pluginboutique.com/products/18100?a_aid=605d605c4aba7 aca estan todos los freebies que anoté 
-### Ableton Push
+## Ableton Push
 #### Script
 Does a piece of hardware really matter in this case? REAPER comes with a stock JS plugin `MIDI Snap To Key`.
 
