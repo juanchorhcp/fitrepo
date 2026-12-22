@@ -1,1 +1,6 @@
-Ac 44469 cargada 22/12 (en r)
+Ac. 44
+Cargada en noviembre
+
+Ac 44469 cargada 22/12 (en realidad lo mande el 15/12)
+
+Retirar receta siguiente el miercoles 23/12
