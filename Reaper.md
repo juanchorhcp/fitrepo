@@ -111,7 +111,7 @@ UJAM Vogue
 Synsonic bd-909: synth drum
 Addictive drums 2 (download)
 TRIAZ player (Free)
-[Sitala - Drum Sampler Plugin](https://decomposer.de/sitala/) Sa
+[Sitala - Drum Sampler Plugin](https://decomposer.de/sitala/) Sampler muy practico. Le cargas un audio y te lo separa por transientes directo a sus pads
 
 ### Orquesta
 The free orchestra 2
