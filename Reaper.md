@@ -52,7 +52,14 @@ Plugin Boutique
 
 
 
+### Compressor
+Universal Audio Teletronix LA-2A Tube Compressor (UAD Connect app)
+UA 1176 Classic FET Compressor (UAD Connect app)
 
+### Delays
+Deelay
+Valhalla supermassive
+Echodude (parecido al valhalla)
 
 ### Effects
 UJAM Finisher Micro (drums - master creativo)
@@ -60,7 +67,8 @@ UJAM Voodoo (gtr)
 QUASAR-106 (sound design creativo - filtro - chorus)
 bx_boom (bass enhancer)
 Universal Audio Century Tube Channel Strip (UAD Connect app)
-### Lo-fi
+
+### Lo-fi fx
 JS Nostalgizer
 Chow tape model (free)
 
@@ -70,9 +78,14 @@ Chow tape model (free)
 	Arreglar Frequency masking entre instrumentos
 TDR Nova
 Green dynamic eq (Tukan)
+
 ### Master
 TDR VOS SLICKEQ
 bx_masterdesk
+
+### Multifuncionales
+StudioVerse audio effects (free demo waves)
+StudioVerse Instruments (free demo waves)
 
 ### Reverb
 Smartelectronix ambience: Classic flexible pleasant reverb
@@ -81,6 +94,7 @@ MAGIC7 (free)
 Cristalline by Baby Audio
 LOFT by 13x audio (free)
 Universal Audio Pure Plate Reverb (UAD Connect app)
+
 ### Saturation
 Saturation knob
 Rogue pre focus by Waves
@@ -88,19 +102,11 @@ Rogue pre focus by Waves
 
 
 
-### Delays
-Deelay
-Valhalla supermassive
-Echodude (parecido al valhalla)
 
-### Compressor
 
-Universal Audio Teletronix LA-2A Tube Compressor (UAD Connect app)
-UA 1176 Classic FET Compressor (UAD Connect app)
 
-### Multifuncionales
-StudioVerse audio effects (free demo waves)
-StudioVerse Instruments (free demo waves)
+
+
 
 ### Tools
 Izotope RX elements
