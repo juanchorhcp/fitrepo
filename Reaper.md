@@ -92,6 +92,7 @@ Echodude (parecido al valhalla)
 ### Vocal processing
 MIO by 13x audio (free)
 T-De-Esser 2 (free)
+
 ### Multifuncionales
 StudioVerse audio effects (free demo waves)
 StudioVerse Instruments (free demo waves)
@@ -102,7 +103,7 @@ Moog en Analog Lab
 
 ### Synths
 Flow Motion FM synth (free - waves)
-
+Analog Lab - Pigments
 ### Piano
 UJAM Vogue
 
