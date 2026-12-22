@@ -57,7 +57,8 @@ Plugin Boutique
 Archetype Tim Henson
 	Trick: preset Multivoicer. 
 		Crear track midi con acordes (the spicier the better)
-		Rutearlo hacia un canal de gtr donde vamos a tocar la melodía
+		Rutearlo hacia un canal de gtr con el preset Multivoicer donde vamos a tocar la melodía 
+		
 ### Compressor
 Universal Audio Teletronix LA-2A Tube Compressor (UAD Connect app)
 UA 1176 Classic FET Compressor (UAD Connect app)
