@@ -1,7 +1,8 @@
 #song
 
 Vibing so low I disguise
-As a frentical fire
+As a frantic fire
+
 
 And leaving my beloved one
      1.           2.        3.      4
