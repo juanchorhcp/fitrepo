@@ -1,14 +1,13 @@
 #song
 Dato: refes vocales -> coldplay, AK y hayley solo para el principio
 		Deberia empezar estirando las silabas y solo con voz
-		Luego instru suaves (gtr y piano elec) entran en disguise mas o menos
+		Luego instru suaves (gtr y piano electrico) entran en disguise mas o menos
 
 Vibing so low 
 I am disguised
 As a frantic fire (esto debe cantarse como los shining)
 Connected to the stars above
 But they have ripped me of
-
 
 
 And leaving my beloved one
