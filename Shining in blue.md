@@ -13,5 +13,12 @@ And shine (I'll be shining shining shining)
 
 Shining in bluuuuuu
 Shining in.... BluuuUU UUUUUH
+
+I
+
+Shining in bluuuuuu
+Shining in.... BluuuUU UUUUUH
 Shining bright
-Shining throuuuuuugh in bluuuueeee
+Shining throuuuugh in bluuuueeeeeeeeeeeeeee
+
+
