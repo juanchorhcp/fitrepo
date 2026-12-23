@@ -14,7 +14,9 @@ And shine (I'll be shining shining shining)
 Shining in bluuuuuu
 Shining in.... BluuuUU UUUUUH
 
-I
+I've lost my body
+I drenched myself
+Water never break out so
 
 Shining in bluuuuuu
 Shining in.... BluuuUU UUUUUH
