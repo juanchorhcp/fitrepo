@@ -1,11 +1,13 @@
 #song
 
+Vibing so low I disguise
+As a frentical fire
+
 And leaving my beloved one
      1.           2.        3.      4
 I also left my fluffy child
 Believing that I'll finally find
 Some shineeee (shine shine)
-
 
 Shining in bluuuuuu
 Shining in.... BluuuUU UUUUUH
@@ -16,7 +18,10 @@ Water scaped so fast that I bent
 So far so good I shall endure
 I'll shining (shining)
 
-
+Whatever waits across this path
+I'll open up my mi i ind
+At least I have a chance to fight
+And shine (I'll be shining shining shining)
 
 Shining in bluuuuuu
 Shining in.... BluuuUU UUUUUH
