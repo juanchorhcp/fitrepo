@@ -11,3 +11,7 @@ I'll open up my mi i ind
 At least I have a chance to fight
 And shine (I'll be shining shining shining)
 
+Shining in bluuuuuu
+Shining in.... BluuuUU UUUUUH
+Shining bright
+Shining throuuuuuugh in bluuuueeee
