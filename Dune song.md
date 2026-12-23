@@ -28,7 +28,7 @@ how strange you are to me
 But if you never hand over
 your purest heart
 I will be yours, no undercover
-I'll make you always my fam
+Nothing/noone will tear us apart
 
 
 
