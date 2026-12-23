@@ -50,4 +50,4 @@ Nothing/no one will tear us apart
 Concepto: romátinco, cariño, dulzura, aventura de a dos, promesas, verse en el otro, sentirse mas vivo, conectar con el alma gemela
 
 Dudas: qué instrumentos me van a conectar el romance con el desierto, dune, arrakis, la futura tragedia, el sentimiento infitino de dos amantes para los cuales no pasa el tiempo, que encuentran una eternidad en ese amor, que en la intimidad solo saben mirarse a los ojos y anhelar el propio momento presente
-	Pienso en viento, en lo rustico de la arena, en lo acogedor de una destiltienda al amanecer (momn)
+	Pienso en viento, en lo rustico de la arena, en lo acogedor de una destiltienda al despertar (momentos antes de partir de nuevo)
