@@ -16,7 +16,7 @@ Shining in.... BluuuUU UUUUUH
 
 I've lost my body
 I drenched myself
-Water never break out so
+Water scaped so fast that I bent
 
 Shining in bluuuuuu
 Shining in.... BluuuUU UUUUUH
