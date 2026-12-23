@@ -47,3 +47,5 @@ Nothing/no one will tear us apart
 
 
 
+Concepto: romátinco, cariño, dulzura
+Dudas: que instrumentos me van a conectar el romance con el desierto, dune, arrakis, la fu
