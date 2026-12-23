@@ -31,6 +31,7 @@ sinte bien abierto, que caiga un peso, que suenen platos o en su defecto que los
 
 Creo que deberia volver al estribillo por cuestion de estructura. Quizas subido 1 tono (si me da la voz)
 
-La imagen sonora que meste tema es una gran representacio
+La imagen sonora que me hago de este tema es una gran representacion de mis emociones al salir de Bahia y todo lo que tuvo que ver con encarar este viaje y oportunidad.
+Quiero que refleje una explosion y que impacte a la primera escuchea
 
 
