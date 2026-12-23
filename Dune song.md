@@ -17,7 +17,11 @@ the one that reminds you of aaaall
 *Chorus*
 The days of sand (dreaming)
 The nights we danced (leaving)
-The g
+The greatest of the lovers
+In the planet of Dune
+
+You wrapped me in a blue scarf
+Neglecting 
 
 
 
