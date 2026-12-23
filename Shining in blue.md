@@ -6,10 +6,6 @@ I also left my fluffy child
 Believing that I'll finally find
 Some shineeee (shine shine)
 
-Whatever waits across this path
-I'll open up my mi i ind
-At least I have a chance to fight
-And shine (I'll be shining shining shining)
 
 Shining in bluuuuuu
 Shining in.... BluuuUU UUUUUH
@@ -19,6 +15,8 @@ I drenched myself
 Water scaped so fast that I bent
 So far so good I shall endure
 I'll shining (shining)
+
+
 
 Shining in bluuuuuu
 Shining in.... BluuuUU UUUUUH
@@ -32,6 +30,6 @@ sinte bien abierto, que caiga un peso, que suenen platos o en su defecto que los
 Creo que deberia volver al estribillo por cuestion de estructura. Quizas subido 1 tono (si me da la voz)
 
 La imagen sonora que me hago de este tema es una gran representacion de mis emociones al salir de Bahia y todo lo que tuvo que ver con encarar este viaje y oportunidad.
-Quiero que refleje una explosion y que impacte a la primera escucha, no necesariamente que guste, pero que las voces te invadas y que los sinte te estremezcan y que la bateria suene solida pero no grande. Que la guitarra sea dulce y limpia, que el bajo encamine
+Quiero que refleje una explosion y que impacte a la primera escucha, no necesariamente que guste, pero que las voces te invadas y que los sinte te estremezcan y que la bateria suene solida pero no grande. Que la guitarra sea dulce y limpia, que el bajo encamine el tema y que lo haga seguir una linea (precission bass - solidez)
 
 
