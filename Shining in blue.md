@@ -32,6 +32,6 @@ sinte bien abierto, que caiga un peso, que suenen platos o en su defecto que los
 Creo que deberia volver al estribillo por cuestion de estructura. Quizas subido 1 tono (si me da la voz)
 
 La imagen sonora que me hago de este tema es una gran representacion de mis emociones al salir de Bahia y todo lo que tuvo que ver con encarar este viaje y oportunidad.
-Quiero que refleje una explosion y que impacte a la primera escuchea
+Quiero que refleje una explosion y que impacte a la primera escucha, no necesariamente que guste, pero que las voces te invadas y que los sinte te estremezcan y que la bateria suene solida pero no grande. Que la guitarra sea dulce y limpia, que el bajo encamine
 
 
