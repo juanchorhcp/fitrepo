@@ -26,6 +26,11 @@ Shining bright
 Shining throuuuugh in bluuuueeeeeeeeeeeeeee
 
 BREAK/BRIDGE
-sinte bien abierto, que caiga un peso, que suenen platos o en su defecto que los sintes se muevan y representen un viaje alborotado que te lleva sacudiendote, que aflora emociones in
+sinte bien abierto, que caiga un peso, que suenen platos o en su defecto que los sintes se muevan y representen un viaje alborotado que te lleva sacudiendote, que aflora emociones intensas y diversas y mezcladas
+
+
+Creo que deberia volver al estribillo por cuestion de estructura. Quizas subido 1 tono (si me da la voz)
+
+La imagen sonora que meste tema es una gran representacio
 
 
