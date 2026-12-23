@@ -11,7 +11,7 @@ close my wounds and form some scars
 *Prechorus*
 *When your tears start dropping*
 *I'll make sure you can't fall*
-*lie you on bed and sing your song*
+*lie you on bed and sing our song*
 *the one that reminds you of aaaall*
 
 *Chorus*
@@ -23,7 +23,7 @@ close my wounds and form some scars
 You wrapped me in a blue scarf
 Neglecting the past
 I'm sure you can't imagine
-how strange you are to me
+how strange you are ./to me (no se si rima mas )
 
 But if you never hand over
 your purest heart
@@ -33,7 +33,7 @@ Nothing/no one will tear us apart
 *Prechorus*
 *When your tears start dropping*
 *I'll make sure you can't fall*
-*lie you on bed and sing your song*
+*lie you on bed and sing our song*
 *the one that reminds you of aaaall*
 
 *Chorus*
