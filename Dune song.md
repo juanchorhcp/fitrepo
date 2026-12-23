@@ -9,16 +9,16 @@ and get inspired
 close my wounds and form some scars
 
 *Prechorus*
-When your tears start dropping
-I'll make sure you can't fall
-lie you on bed and sing your song
-the one that reminds you of aaaall
+*When your tears start dropping*
+*I'll make sure you can't fall*
+*lie you on bed and sing your song*
+*the one that reminds you of aaaall*
 
 *Chorus*
-The days of sand (dreaming)
-The nights we danced (leaving)
-The greatest of the lovers
-In the planet of Dune
+*The days of sand (dreaming)*
+*The nights we danced (leaving)*
+*The greatest of the lovers*
+*In the planet of Dune*
 
 You wrapped me in a blue scarf
 Neglecting the past
@@ -28,7 +28,20 @@ how strange you are to me
 But if you never hand over
 your purest heart
 I will be yours, no undercover
-Nothing/noone will tear us apart
+Nothing/no one will tear us apart
+
+*Prechorus*
+*When your tears start dropping*
+*I'll make sure you can't fall*
+*lie you on bed and sing your song*
+*the one that reminds you of aaaall*
+
+*Chorus*
+*The days of sand (dreaming)*
+*The nights we danced (leaving)*
+*The greatest of the lovers*
+*In the planet of Dune*
+
 
 
 
