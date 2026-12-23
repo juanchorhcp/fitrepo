@@ -1,7 +1,10 @@
 #song
 
-Vibing so low I disguise
-As a frantic fire
+Vibing so low 
+I am disguised
+As a frantic fire (esto debe cantarse como los shining)
+
+
 
 
 And leaving my beloved one
