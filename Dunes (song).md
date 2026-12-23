@@ -24,7 +24,7 @@ close my wounds and form some scars
 *In the planet of dunes*
 
 You wrapped me in a blue scarf
-Neglecting the past
+Neglecting you past
 I'm sure you can't imagine
 how strange you are./are to me. 
 						(no se si rima mas "are" con scarf y past o "me" con imagine)
