@@ -25,6 +25,7 @@ Shining in.... BluuuUU UUUUUH
 Shining bright
 Shining throuuuugh in bluuuueeeeeeeeeeeeeee
 
-BRID
+BREAK/BRIDGE
+sinte bien abierto, que caiga un peso, que suenen platos o en su defecto que los sintes se muevan y representen un viaje alborotado que te lleva sacudiendote, que aflora emociones in
 
 
