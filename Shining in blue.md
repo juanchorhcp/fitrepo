@@ -17,10 +17,14 @@ Shining in.... BluuuUU UUUUUH
 I've lost my body
 I drenched myself
 Water scaped so fast that I bent
+So far so good I shall endure
+I'll shining (shining)
 
 Shining in bluuuuuu
 Shining in.... BluuuUU UUUUUH
 Shining bright
 Shining throuuuugh in bluuuueeeeeeeeeeeeeee
+
+BRID
 
 
