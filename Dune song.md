@@ -15,7 +15,9 @@ lie you on bed and sing your song
 the one that reminds you of aaaall
 
 *Chorus*
-
+The days of sand (dreaming)
+The nights we danced (leaving)
+The g
 
 
 
