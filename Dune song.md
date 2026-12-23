@@ -51,4 +51,5 @@ Concepto: romátinco, cariño, dulzura, aventura de a dos, promesas, verse en el
 
 Dudas: qué instrumentos me van a conectar el romance con el desierto, dune, arrakis, la futura tragedia, el sentimiento infitino de dos amantes para los cuales no pasa el tiempo, que encuentran una eternidad en ese amor, que en la intimidad solo saben mirarse a los ojos y anhelar el propio momento presente
 	Pienso en viento, en lo rustico de la arena, en lo acogedor de una destiltienda al despertar (momentos antes de partir de nuevo)
-	Pienso en un sinte que hans use en dune, algo analogico, puede ser con texturas mas complejas de fondo pero que solo aña
+	Pienso en un sinte que hans use en dune, algo analogico, puede ser con texturas mas complejas de fondo pero que solo añadan candy
+	Debe sonar melancolico un poco para contraponerse a la dulzura de la letra ya que estamos en pleno contexto de supervivencia. Den
