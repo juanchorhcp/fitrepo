@@ -10,5 +10,6 @@ close my wounds and form some scars
 
 When your tears start dropping
 I'll make sure you can't fall
-lie yo
+lie you on bed and sing your song
+the 
 
