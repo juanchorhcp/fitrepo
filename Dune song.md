@@ -25,8 +25,9 @@ Neglecting the past
 I'm sure you can't imagine
 how strange you are to me
 
-But if you never quit
-the
+But if you never hand over
+your purest heart
+I
 
 
 
