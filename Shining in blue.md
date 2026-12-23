@@ -1,5 +1,7 @@
 #song
 Dato: refes vocales -> coldplay, AK y hayley solo para el principio
+		Deberia empezar estirando las silabas y solo con voz
+		Luego instru suaves (gtr y piano elec) entran en disguise mas o menos
 
 Vibing so low 
 I am disguised
