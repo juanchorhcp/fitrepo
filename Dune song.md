@@ -27,7 +27,7 @@ how strange you are to me
 
 But if you never hand over
 your purest heart
-I
+I will be yours 
 
 
 
