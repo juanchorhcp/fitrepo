@@ -18,7 +18,7 @@ close my wounds and form some scars
 *The days of sand (dreaming)*
 *The nights we danced (leaving)*
 *The greatest of the lovers*
-*In the planet of Dune*
+*In the planet of dunes*
 
 You wrapped me in a blue scarf
 Neglecting the past
@@ -42,7 +42,7 @@ Nothing/no one will tear us apart
 *The days of sand (dreaming)*
 *The nights we danced (leaving)*
 *The greatest of the lovers*
-*In the planet of Dune*
+*In the planet of dunes*
 
 
 
