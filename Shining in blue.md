@@ -22,7 +22,7 @@ Shining in.... BluuuUU UUUUUH
 
 I've lost my body
 I drenched myself
-Water scaped so fast that I bent
+Water scaped so fast I bent
 So far so good I shall endure
 I'll shining (shining)
 
