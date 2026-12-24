@@ -6,5 +6,6 @@ Historias de fantasmas - Siri Hustvedt
     Su favorito por lejos de 2026
 
 ## Agus Ressia Colotto
-El monje que manejaba una ferrari
-    Desarrollo personal. Me lo recomendó 
+El monje que vendió su Ferrari - Robin Sharma
+    Desarrollo personal. Me lo recomendó fuertemente.
+    Un ab
