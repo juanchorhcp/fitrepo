@@ -7,14 +7,14 @@ Vibing so low
 I am disguised
 As a frantic fire (esto debe cantarse como los shining)
 Connected to the stars above
-But they already ripped me off
+But they already ripped me off 
 from my place
 
 
 And leaving my beloved one
      1.           2.        3.      4
 I also left my fluffy child
-Believing that I'll finally find
+Believing I finally find
 Some shineeee (shine shine)
 
 Shining in bluuuuuu
