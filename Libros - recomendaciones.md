@@ -5,4 +5,6 @@ Historias de fantasmas - Siri Hustvedt
     El duelo como método de conocimiento. Si el yo se construye con el otro, que sucede cuando el otro falta?
     Su favorito por lejos de 2026
 
-## Agus Ressia
+## Agus Ressia Colotto
+El monje que manejaba una ferrari
+    Desarrollo personal. Me lo recomendó 
