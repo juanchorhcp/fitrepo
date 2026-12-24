@@ -7,7 +7,7 @@ Vibing so low
 I am disguised
 As a frantic fire (esto debe cantarse como los shining)
 Connected to the stars above
-But they have ripped me off 
+But they already ripped me off
 from my place
 
 
