@@ -8,4 +8,5 @@ Historias de fantasmas - Siri Hustvedt
 ## Agus Ressia Colotto
 El monje que vendió su Ferrari - Robin Sharma
     Desarrollo personal. Me lo recomendó fuertemente.
-    Un ab
+    Un abogado de éxito que tras un colapso vende su Ferrari y todo lo demás para buscarle un significado mas profundo a la vida
+
