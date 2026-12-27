@@ -10,3 +10,9 @@ TMNT Shredder's Revenge
 Streets of rage 4
 Gris
 Hollow knight
+Fez
+In stars and time
+Black souls
+Black souls II
+OneShot
+Rogue leg
