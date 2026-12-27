@@ -17,6 +17,7 @@ kanban-plugin: board
 - [ ] [[Reel - Old game new game recs]]
 - [ ] [[Dump o Reel - Juegos gratuitos]]
 - [ ] [[Dump o Reel - Juegos cooperativos]]
+- [ ] [[Reel - A que juegan los que te rodean?]]
 
 
 ## Próximo a grabar 🔴⏫
