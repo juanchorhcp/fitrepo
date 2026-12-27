@@ -37,3 +37,7 @@ Super Mario world
 Timespinner
 Pokemon reborn
 Gravity circuit
+Zelda a link to the past
+Iconoclasts
+Megaman X8
+Super metroid
