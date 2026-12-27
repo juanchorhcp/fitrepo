@@ -18,4 +18,8 @@ OneShot
 Rogue legacy
 Super blood hockey
 Yarntown
-Crypt of the
+Crypt of the necrodancer
+Shotgun king
+Evoland
+Dead cells
+Cuphead
