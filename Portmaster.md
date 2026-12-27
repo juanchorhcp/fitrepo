@@ -23,3 +23,8 @@ Shotgun king
 Evoland
 Dead cells
 Cuphead
+Arco
+The cosmic wheel sisterhood
+Blazing beaks
+Flynn: son of crimson
+Nuclear throne
