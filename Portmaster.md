@@ -41,3 +41,5 @@ Zelda a link to the past
 Iconoclasts
 Megaman X8
 Super metroid
+Pokemon rejuvenation
+To the moon
