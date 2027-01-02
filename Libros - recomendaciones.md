@@ -10,3 +10,8 @@ El monje que vendió su Ferrari - Robin Sharma
     Desarrollo personal. Me lo recomendó fuertemente.
     Un abogado de éxito que tras un colapso vende su Ferrari y todo lo demás para buscarle un significado mas profundo a la vida
 
+# Almendra
+Yo contengo multitudes - Ed yong (habla de bacterias)
+El orden del tiempo - Carlo rovelli (desmenuza todo lo que creemos saber del tiempo explicado con terminos de física)
+Pura pasion - annie erneaux (una mujer se obsesiona con un hombre y pone en riesgo toda su vida)
+Carry on - rainbow rowell (como si harry)
