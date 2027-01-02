@@ -13,5 +13,5 @@ El monje que vendió su Ferrari - Robin Sharma
 # Almendra
 Yo contengo multitudes - Ed yong (habla de bacterias)
 El orden del tiempo - Carlo rovelli (desmenuza todo lo que creemos saber del tiempo explicado con terminos de física)
-Pura pasion - annie erneaux (una mujer se obsesiona con un hombre y pone en riesgo toda su vida)
-Carry on - rainbow rowell (como si harry)
+Pura pasion - annie erneaux (lectura muy adictiva. Una mujer se obsesiona con un hombre y pone en riesgo toda su vida)
+Carry on - rainbow rowell (lectura muy adictiva. Como si harry se hubiese enamorado de draco. Historia muy tierna.)
